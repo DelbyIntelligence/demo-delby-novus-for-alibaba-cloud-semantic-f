@@ -1,0 +1,2 @@
+function c(o){const e=new Float32Array(1024),n=a(o.toLowerCase()),r=o.toLowerCase().split(/\s+/).reduce((t,s)=>t+a(s),0);for(let t=0;t<1024;t++){const s=t/1024;e[t]=Math.sin(n+s*Math.PI*2)*.3+Math.cos(r+s*Math.PI*4)*.2+Math.sin(s*Math.PI*8)*.1}return e}function a(o){let e=0;for(let n=0;n<o.length;n++)e=(e<<5)-e+o.charCodeAt(n),e|=0;return e/1e6}export{c as generateEmbedding};
+//# sourceMappingURL=embeddings-DBdyYEqD.js.map
